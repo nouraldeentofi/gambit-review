@@ -1,0 +1,1 @@
+import{t}from"./tablebase-Dv5u3plC.js";var e=t;function n(t,n){let r=e[t.split(` `).slice(0,4).join(` `)];return r?{was:r.is,now:r.loss?.includes(n)?`loss`:r.draw?.includes(n)?`draw`:r.is}:null}export{n as t};
